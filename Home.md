@@ -1,13 +1,20 @@
 
 
 NOTE: implementation is based on `EEC.CustomAbility.EMP` in `EEC`.
+
 https://github.com/GTFO-Modding/ExtraEnemyCustomization/tree/master/ExtraEnemyCustomization/CustomAbilities/EMP
 
 ***
 # Predefined EMP event
+
 ## EMP Instant Shock
+
 Perform an instant EMP shock (like the one in EEC).
+
 All EMP-able targets will be EMP-ed if being in the specified range.
+
+From version 1.1.0 on, EMP shock disables map.
+
 ```
 {
   "Trigger": 0,
@@ -27,7 +34,9 @@ All EMP-able targets will be EMP-ed if being in the specified range.
 ```
 
 ## Toggle Persistent EMP state
+
 Turn on/off pEMP.
+
 ```
 {
   "Trigger": 0,
@@ -70,7 +79,8 @@ Turn on/off pEMP.
         "PlayerFlashLight": true, // If true, player's flashlight will be turned off.
         "EnvLight": true, // If true, all environment lights (LG_Light) in this pEMP sphere will be turned off.
         "GunSight": true, // If true, Gear sight will be disabled (will disable thermal sight as well)
-        "Sentry": true // If true, sentry will be undeployable, deployed sentry will be turned offline.
+        "Sentry": true, // If true, sentry will be undeployable, deployed sentry will be turned offline.
+        "Map": true, // If true, map will be disabled.
       }
     }
   ]
