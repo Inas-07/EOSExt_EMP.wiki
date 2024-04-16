@@ -37,7 +37,7 @@ https://github.com/GTFO-Modding/ExtraEnemyCustomization/tree/master/ExtraEnemyCu
         "PlayerFlashLight": true, // If true, player's flashlight will be turned off.
         "EnvLight": true, // If true, all environment lights (LG_Light) in this pEMP sphere will be turned off.
         "GunSight": true, // If true, Gear sight will be disabled (will disable thermal sight as well)
-        "Sentry": true, // If true, sentry will be undeployable, deployed sentry will be turned offline.
+        "Sentry": true, // If true, deployed sentry will be turned offline.
         "Map": true, // If true, map will be disabled.
       }
     }
